@@ -34,7 +34,7 @@ Static analysis and dependency lookups can be meaningfully "faked" with a frozen
 
 ## Why the OSV.dev fixture is real, frozen data
 
-`data/osv_fixture.json` is not invented. It's a frozen copy of an actual response from the real [OSV.dev API](https://osv.dev/) (Google's open vulnerability database) for the exact packages/versions in `data/demo_requirements.txt`, captured live on 2026-08-22. This keeps CI deterministic and network-independent without fabricating CVE data - `--live` mode queries the real API directly.
+`data/osv_fixture.json` is not invented. It's a frozen copy of an actual response from the real [OSV.dev API](https://osv.dev/) (Google's open vulnerability database) for the exact packages/versions in `data/sca_demo_input.txt`, captured live on 2026-08-22. This keeps CI deterministic and network-independent without fabricating CVE data - `--live` mode queries the real API directly.
 
 ## Scope note
 
