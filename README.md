@@ -140,7 +140,7 @@ code 1)**, and a Docker build/smoke-test on every push — see [`.github/workflo
   ~70-line Flask app with three intentional bugs, clearly commented, running only on localhost -
   not a production codebase, not exposed anywhere by default.
 - **The OSV.dev dependency data is real, not fabricated.** `data/osv_fixture.json` is a frozen copy
-  of an actual OSV.dev API response for the exact packages in `data/demo_requirements.txt`,
+  of an actual OSV.dev API response for the exact packages in `data/sca_demo_input.txt`,
   captured live - see its header comment for exactly what was queried and when.
 
 ## Tech stack

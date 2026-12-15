@@ -28,7 +28,7 @@ from appsec_gate.sca.osv_client import OSVClient
 from appsec_gate.target.vulnerable_app import create_app
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-DEMO_REQUIREMENTS = REPO_ROOT / "data" / "demo_requirements.txt"
+DEMO_INPUT = REPO_ROOT / "data" / "sca_demo_input.txt"
 DEMO_OSV_FIXTURE = REPO_ROOT / "data" / "osv_fixture.json"
 
 

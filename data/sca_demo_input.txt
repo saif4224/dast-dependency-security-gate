@@ -1,0 +1,13 @@
+# Demo manifest for the SCA module. Deliberately pins old versions of
+# PyYAML/Flask/click (each with a real, documented vulnerability - see
+# data/osv_fixture.json) alongside a certifi pin that the frozen fixture marks clean, so the
+# demo output shows both vulnerable and clean dependencies.
+#
+# This file is scanned, never installed. It is a test fixture, not a
+# dependency manifest, so it is not named requirements*.txt and dependency
+# monitors do not report its deliberately old pins as this project's own
+# exposure. The real dependencies are in requirements.txt at the repo root.
+pyyaml==5.3
+flask==0.12
+click==8.1.7
+certifi==2024.7.4

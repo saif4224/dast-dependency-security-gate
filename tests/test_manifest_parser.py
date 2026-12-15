@@ -2,7 +2,7 @@ from pathlib import Path
 
 from appsec_gate.sca.manifest_parser import parse_requirements
 
-FIXTURE = Path(__file__).parent.parent / "data" / "demo_requirements.txt"
+FIXTURE = Path(__file__).parent.parent / "data" / "sca_demo_input.txt"
 
 
 def test_parses_all_pinned_packages():
